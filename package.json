@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.0",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.0.0",
+    "node": "^20.19.6",
+    "nodemon": "^3.1.11",
+    "module": "es5"
+  },
+  "name": "aggregation-mongodb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
